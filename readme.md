@@ -1,29 +1,33 @@
+<div align="center">
 
-
-# ⚡ ARYAN'S DSA JOURNEY
-
-\<div align="center">
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2500&pause=900&color=00E5A8&center=true&vCenter=true&width=850&lines=DATA+STRUCTURES+%26+ALGORITHMS;THINK.+CODE.+OPTIMIZE.;ONE+PROBLEM+AT+A+TIME](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=28\&duration=2500\&pause=900\&color=00E5A8\&center=true\&vCenter=true\&width=850\&lines=DATA+STRUCTURES+%26+ALGORITHMS;THINK.+CODE.+OPTIMIZE.;ONE+PROBLEM+AT+A+TIME)." alt="Typing animation" />
+<img width="100%" src="assets/banner.svg" alt="Aryan's DSA Journey: binary search finding 23 in a sorted array" />
 
 ### 🧠 Building Logic. Mastering Algorithms. Becoming a Better Problem Solver.
 
-\<br/>
-
-\<a href="[https://github.com/aryan-agrawal88](https://github.com/aryan-agrawal88)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Aryan%20Agrawal-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Aryan%20Agrawal-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-\</a>
-\<a href="[https://leetcode.com/u/aryanbindal8989/](https://leetcode.com/u/aryanbindal8989/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
-\</a>
-\<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java"/>
-\<img src="[https://img.shields.io/badge/Focus-DSA-00C896?style=for-the-badge](https://img.shields.io/badge/Focus-DSA-00C896?style=for-the-badge)" alt="DSA"/>
-
-\<br/>\<br/>
+<a href="https://github.com/aryan-agrawal88"><img src="https://img.shields.io/badge/GitHub-Aryan%20Agrawal-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://leetcode.com/u/aryanbindal8989/"><img src="https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Focus-DSA-00C896?style=for-the-badge" alt="DSA" />
 
 *"Great programmers are not born with solutions. They build the ability to find them."*
 
-\</div>
+</div>
+
+---
+
+## 📑 Table of Contents
+
+- [About This Journey](#-01-about-this-journey)
+- [GitHub Activity](#-02-github-activity)
+- [Progress Tracker](#-03-dsa-progress-tracker)
+- [Learning Tree](#-04-my-dsa-learning-tree)
+- [Learning Roadmap](#-05-complete-learning-roadmap)
+- [Problem-Solving Workflow](#-06-my-problem-solving-workflow)
+- [Complexity Cheat Sheet](#️-07-complexity-cheat-sheet)
+- [Coding Platforms](#-08-coding-platforms)
+- [Repository Structure](#-09-repository-structure)
+- [Developer Mindset](#-10-the-developer-mindset)
+- [Connect With Me](#-11-connect-with-me)
 
 ---
 
@@ -46,32 +50,29 @@ My goal is simple: **understand the logic behind every solution, not just get th
 
 ### My Developer Snapshot
 
-| Category              | Details                                        |
-| :-------------------- | :--------------------------------------------- |
-| 🎓 Education          | B.Tech CSE, GLA University                     |
-| ☕ Primary Language    | Java                                           |
-| 🧠 Main Focus         | Data Structures & Algorithms                   |
-| 🧩 Practice Platform  | LeetCode                                       |
+| Category             | Details                                        |
+| :------------------- | :--------------------------------------------- |
+| 🎓 Education         | B.Tech CSE, GLA University                     |
+| ☕ Primary Language   | Java                                           |
+| 🧠 Main Focus        | Data Structures & Algorithms                   |
+| 🧩 Practice Platform | LeetCode                                       |
 | 🛠️ Development Tools | VS Code, Git, GitHub                           |
-| 🎯 Long-Term Goal     | Strong problem-solving and interview readiness |
+| 🎯 Long-Term Goal    | Strong problem-solving and interview readiness |
 
 ---
 
 ## 📊 02. GITHUB ACTIVITY
 
-\<div align="center">
+<div align="center">
 
 ### My Contribution Graph
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=aryan-agrawal88&bg_color=0d1117&color=00e5a8&line=8b5cf6&point=ff8c42&area=true&hide_border=true&custom_title=ARYAN](https://github-readme-activity-graph.vercel.app/graph?username=aryan-agrawal88\&bg_color=0d1117\&color=00e5a8\&line=8b5cf6\&point=ff8c42\&area=true\&hide_border=true\&custom_title=ARYAN)'S%20GITHUB%20ACTIVITY" alt="GitHub contribution activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryan-agrawal88&bg_color=0d1117&color=00e5a8&line=8b5cf6&point=ff8c42&area=true&hide_border=true&custom_title=ARYAN%27S%20GITHUB%20ACTIVITY" alt="GitHub contribution activity graph" />
 
-\<br/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aryan-agrawal88&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e5a8&icon_color=ff8c42&text_color=ffffff" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan-agrawal88&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e5a8&text_color=ffffff" alt="Most used languages" />
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=aryan-agrawal88&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e5a8&icon_color=ff8c42&text_color=ffffff](https://github-readme-stats.vercel.app/api?username=aryan-agrawal88\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=00e5a8\&icon_color=ff8c42\&text_color=ffffff)" alt="GitHub statistics"/>
-
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aryan-agrawal88&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e5a8&text_color=ffffff](https://github-readme-stats.vercel.app/api/top-langs/?username=aryan-agrawal88\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=00e5a8\&text_color=ffffff)" alt="Most used languages"/>
-
-\</div>
+</div>
 
 ---
 
@@ -79,7 +80,7 @@ My goal is simple: **understand the logic behind every solution, not just get th
 
 Every solved problem is another step towards stronger logic.
 
-\<div align="center">
+<div align="center">
 
 |     🏆 Metric    | Current Progress | Target |
 | :--------------: | :--------------: | :----: |
@@ -93,9 +94,9 @@ Every solved problem is another step towards stronger logic.
 
 `░░░░░░░░░░░░░░░░░░░░` **0%**
 
-\</div>
+</div>
 
-> Update these numbers as you solve problems. The GitHub activity graph tracks GitHub contributions, not LeetCode submissions.
+> These numbers are updated manually. The GitHub activity graph tracks GitHub contributions, not LeetCode submissions.
 
 ---
 
@@ -106,27 +107,21 @@ A roadmap from programming fundamentals to advanced problem-solving.
 ```mermaid
 flowchart TD
     A(["🚀 DSA JOURNEY"])
-
     A --> B["Programming Fundamentals"]
     B --> C["Arrays & Strings"]
     C --> D["Searching & Sorting"]
     D --> E["Mathematics & Bit Manipulation"]
     E --> F["Recursion & Backtracking"]
-
     F --> G{"DATA STRUCTURES"}
-
     G --> H["Linked Lists"]
     G --> I["Stacks & Queues"]
     G --> J["Hashing"]
-
     H --> K["Trees & BST"]
     I --> K
     J --> K
-
     K --> L["Graphs"]
     L --> M["Dynamic Programming"]
-    M --> N["Advanced Algorithms"]
-
+    M --> N["Advanced DS & Algorithms"]
     N --> O(["🏆 PROBLEM-SOLVING MASTERY"])
 
     classDef start fill:#123d2b,stroke:#00e5a8,color:#ffffff,stroke-width:3px
@@ -142,12 +137,7 @@ flowchart TD
     class O finish
 ```
 
-**Colour Guide**
-
-- 🟢 Emerald: Journey milestones.
-- 🔵 Cyan: Programming foundations.
-- 🟣 Violet: Core data structures.
-- 🟠 Orange: Advanced concepts.
+**Colour Guide:** 🟢 Journey milestones · 🔵 Programming foundations · 🟣 Core data structures · 🟠 Advanced concepts
 
 ---
 
@@ -155,8 +145,8 @@ flowchart TD
 
 Track your learning topic by topic.
 
-\<details>
-\<summary>🟢 \<b>01. Programming Fundamentals\</b>\</summary>
+<details>
+<summary>🟢 <b>01. Programming Fundamentals</b></summary>
 
 - [ ] Java syntax and fundamentals
 - [ ] Variables and data types
@@ -165,10 +155,10 @@ Track your learning topic by topic.
 - [ ] Methods and functions
 - [ ] Object-oriented programming basics
 
-\</details>
+</details>
 
-\<details>
-\<summary>🔵 \<b>02. Arrays & Strings\</b>\</summary>
+<details>
+<summary>🔵 <b>02. Arrays & Strings</b></summary>
 
 - [ ] Array traversal and operations
 - [ ] Searching in arrays
@@ -176,24 +166,12 @@ Track your learning topic by topic.
 - [ ] Sliding window
 - [ ] Prefix sums
 - [ ] String manipulation
-- [ ] Frequency counting
+- [ ] Frequency counting in arrays and strings
 
-\</details>
+</details>
 
-\<details>
-\<summary>🟣 \<b>03. Mathematics & Bit Manipulation\</b>\</summary>
-
-- [ ] Prime numbers
-- [ ] GCD and LCM
-- [ ] Number theory
-- [ ] Modular arithmetic
-- [ ] Bitwise operators
-- [ ] Bit manipulation problems
-
-\</details>
-
-\<details>
-\<summary>🟠 \<b>04. Searching & Sorting\</b>\</summary>
+<details>
+<summary>🟣 <b>03. Searching & Sorting</b></summary>
 
 - [ ] Linear search
 - [ ] Binary search
@@ -203,10 +181,22 @@ Track your learning topic by topic.
 - [ ] Merge sort
 - [ ] Quick sort
 
-\</details>
+</details>
 
-\<details>
-\<summary>🟢 \<b>05. Recursion & Backtracking\</b>\</summary>
+<details>
+<summary>🟠 <b>04. Mathematics & Bit Manipulation</b></summary>
+
+- [ ] Prime numbers
+- [ ] GCD and LCM
+- [ ] Number theory
+- [ ] Modular arithmetic
+- [ ] Bitwise operators
+- [ ] Bit manipulation problems
+
+</details>
+
+<details>
+<summary>🟢 <b>05. Recursion & Backtracking</b></summary>
 
 - [ ] Recursion fundamentals
 - [ ] Recursion tree
@@ -215,10 +205,10 @@ Track your learning topic by topic.
 - [ ] Combination problems
 - [ ] Backtracking patterns
 
-\</details>
+</details>
 
-\<details>
-\<summary>🔵 \<b>06. Linked Lists\</b>\</summary>
+<details>
+<summary>🔵 <b>06. Linked Lists</b></summary>
 
 - [ ] Singly linked list
 - [ ] Doubly linked list
@@ -227,10 +217,10 @@ Track your learning topic by topic.
 - [ ] Fast and slow pointers
 - [ ] Cycle detection
 
-\</details>
+</details>
 
-\<details>
-\<summary>🟣 \<b>07. Stacks & Queues\</b>\</summary>
+<details>
+<summary>🟣 <b>07. Stacks & Queues</b></summary>
 
 - [ ] Stack implementation
 - [ ] Queue implementation
@@ -239,21 +229,21 @@ Track your learning topic by topic.
 - [ ] Monotonic stack
 - [ ] Next greater element
 
-\</details>
+</details>
 
-\<details>
-\<summary>🟠 \<b>08. Hashing\</b>\</summary>
+<details>
+<summary>🟠 <b>08. Hashing</b></summary>
 
 - [x] HashSet fundamentals
 - [x] HashSet traversal
 - [ ] HashMap
-- [ ] Frequency counting
+- [ ] Frequency counting with HashMap
 - [ ] Hashing-based problem solving
 
-\</details>
+</details>
 
-\<details>
-\<summary>🔵 \<b>09. Trees & Binary Search Trees\</b>\</summary>
+<details>
+<summary>🔵 <b>09. Trees & Binary Search Trees</b></summary>
 
 - [ ] Binary tree fundamentals
 - [ ] Tree representation
@@ -265,10 +255,10 @@ Track your learning topic by topic.
 - [ ] Tree height and diameter
 - [ ] Lowest common ancestor
 
-\</details>
+</details>
 
-\<details>
-\<summary>🟢 \<b>10. Graphs\</b>\</summary>
+<details>
+<summary>🟢 <b>10. Graphs</b></summary>
 
 - [ ] Graph representation
 - [ ] Breadth First Search (BFS)
@@ -278,10 +268,10 @@ Track your learning topic by topic.
 - [ ] Shortest path algorithms
 - [ ] Minimum spanning tree
 
-\</details>
+</details>
 
-\<details>
-\<summary>🟣 \<b>11. Dynamic Programming\</b>\</summary>
+<details>
+<summary>🟣 <b>11. Dynamic Programming</b></summary>
 
 - [ ] Memoization
 - [ ] Tabulation
@@ -290,10 +280,10 @@ Track your learning topic by topic.
 - [ ] Knapsack problems
 - [ ] Longest common subsequence
 
-\</details>
+</details>
 
-\<details>
-\<summary>🟠 \<b>12. Advanced Data Structures & Algorithms\</b>\</summary>
+<details>
+<summary>🟠 <b>12. Advanced Data Structures & Algorithms</b></summary>
 
 - [ ] Heaps and priority queues
 - [ ] Greedy algorithms
@@ -302,7 +292,7 @@ Track your learning topic by topic.
 - [ ] Fenwick trees
 - [ ] Advanced graph algorithms
 
-\</details>
+</details>
 
 ---
 
@@ -322,7 +312,7 @@ flowchart TD
     H(["📝 DOCUMENT THE LEARNING"])
 
     A --> B --> C --> D --> E --> F --> G --> H
-    H -.-> A
+    H -. next problem .-> A
 
     classDef step fill:#17334a,stroke:#38bdf8,color:#ffffff
     classDef improve fill:#332554,stroke:#a78bfa,color:#ffffff
@@ -346,30 +336,25 @@ For every problem, I try to understand:
 
 ## ⏱️ 07. COMPLEXITY CHEAT SHEET
 
-| Complexity | Meaning      | Example                  |
-| :--------: | :----------- | :----------------------- |
-|    O(1)    | Constant     | Array index access       |
-|  O(log n)  | Logarithmic  | Binary search            |
-|    O(n)    | Linear       | Array traversal          |
-| O(n log n) | Linearithmic | Merge sort               |
-|    O(n²)   | Quadratic    | Nested loops             |
-|    O(2ⁿ)   | Exponential  | Some recursive solutions |
+| Complexity | Meaning      | Example                     |
+| :--------: | :----------- | :-------------------------- |
+|    O(1)    | Constant     | Array index access          |
+|  O(log n)  | Logarithmic  | Binary search               |
+|    O(n)    | Linear       | Array traversal             |
+| O(n log n) | Linearithmic | Merge sort                  |
+|    O(n²)   | Quadratic    | Comparing all pairs         |
+|    O(2ⁿ)   | Exponential  | Generating all subsets      |
 
 ---
 
 ## 💻 08. CODING PLATFORMS
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://leetcode.com/u/aryanbindal8989/](https://leetcode.com/u/aryanbindal8989/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-SOLVE%20PROBLEMS-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-SOLVE%20PROBLEMS-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode profile"/>
-\</a>
+<a href="https://leetcode.com/u/aryanbindal8989/"><img src="https://img.shields.io/badge/LeetCode-SOLVE%20PROBLEMS-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
+<a href="https://github.com/aryan-agrawal88"><img src="https://img.shields.io/badge/GitHub-EXPLORE%20MY%20CODE-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
 
-\<a href="[https://github.com/aryan-agrawal88](https://github.com/aryan-agrawal88)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-EXPLORE%20MY%20CODE-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-EXPLORE%20MY%20CODE-181717?style=for-the-badge\&logo=github)" alt="GitHub profile"/>
-\</a>
-
-\</div>
+</div>
 
 ---
 
@@ -379,25 +364,16 @@ The repository is organized around my Java learning and practice.
 
 ```text
 DSA_Problem/
-│
 ├── basic/
 │   └── Basic_Package/
 │       └── HashSet_in_Java/
 │           ├── Coding_assignment_6.java
 │           ├── Traversing_a_HashSet.java
 │           └── ...
-│
-├── [Future Topics]/
-│   ├── Arrays/
-│   ├── Strings/
-│   ├── LinkedList/
-│   ├── Trees/
-│   └── Graphs/
-│
 └── README.md
 ```
 
-*The future-topic folders are planned areas for organizing upcoming implementations.*
+**Planned folders:** `Arrays/`, `Strings/`, `LinkedList/`, `Trees/`, `Graphs/`
 
 ---
 
@@ -415,27 +391,18 @@ DSA_Problem/
 
 ## 🌐 11. CONNECT WITH ME
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/aryan-agrawal88](https://github.com/aryan-agrawal88)">   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a>
+<a href="https://github.com/aryan-agrawal88"><img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://leetcode.com/u/aryanbindal8989/"><img src="https://img.shields.io/badge/LeetCode-Find%20Me-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://linkedin.com/in/aryan-agrawal-2026-cse"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 
-\<a href="[https://leetcode.com/u/aryanbindal8989/](https://leetcode.com/u/aryanbindal8989/)">   \<img src="[https://img.shields.io/badge/LeetCode-Find%20Me-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Find%20Me-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a>
-
-\<a href="[https://linkedin.com/in/aryan-agrawal-2026-cse](https://linkedin.com/in/aryan-agrawal-2026-cse)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00E5A8&center=true&vCenter=true&width=650&lines=KEEP+LEARNING.;KEEP+BUILDING.;KEEP+SOLVING](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=22\&duration=3000\&pause=1000\&color=00E5A8\&center=true\&vCenter=true\&width=650\&lines=KEEP+LEARNING.;KEEP+BUILDING.;KEEP+SOLVING)." alt="Keep learning animation"/>
-
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00E5A8&center=true&vCenter=true&width=650&lines=KEEP+LEARNING.;KEEP+BUILDING.;KEEP+SOLVING." alt="Keep learning animation" />
 
 ### ☕ Built with Java, curiosity, and a lot of debugging.
 
----
-
-### "The goal isn't to solve one hundred problems. It's to become the person who knows how to solve the hundred-and-first."
+*"The goal isn't to solve one hundred problems. It's to become the person who knows how to solve the hundred-and-first."*
 
 **— Aryan's DSA Journey**
 
-\</div>
-
+</div>
