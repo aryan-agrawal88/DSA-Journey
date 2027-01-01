@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 1 | 0 | 0 |
+| 2 | 1 | 1 | 0 |
 
 ## Activity
 
@@ -15,14 +15,17 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 1 | 100% |
-| Hash Table | 1 | 100% |
+| Array | 1 | 50% |
+| Hash Table | 1 | 50% |
+| Linked List | 1 | 50% |
+| Math | 1 | 50% |
+| Recursion | 1 | 50% |
 
 ## Topics
 
@@ -30,4 +33,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
+| [Linked List](Topics/linked-list/) | 1 |
+| [Math](Topics/math/) | 1 |
+| [Recursion](Topics/recursion/) | 1 |
 <!---LeetHub Summary End-->
