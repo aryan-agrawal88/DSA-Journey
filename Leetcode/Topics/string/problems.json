@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2027-01-02T14:27:49.719Z",
+  "problems": [
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "Leetcode/0344-reverse-string/",
+      "readmePath": "Leetcode/0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0344-reverse-string.java",
+          "path": "Leetcode/0344-reverse-string/0344-reverse-string.java",
+          "sha": "e1730da25124aedcfc4be975f8fbedc9ea222fa3",
+          "lastSyncedAt": "2027-01-02T14:27:49.719Z"
+        }
+      ]
+    }
+  ]
+}
